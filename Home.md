@@ -1,10 +1,10 @@
-# Tietorakenteiden harjoitustyö periodi 2, syksy 2017
+# Tietorakenteiden harjoitustyö periodi 3, kevät 2018
 ## Ohjaaja
 
-* Mauri Karlin, (sukunimi@cs.helsinki.fi), telegrammissa @rovaniemii 
+* Saska Dönges, (etunimi@cs.helsinki.fi), saskeli@IRCnet 
 
 ## Aloitustilaisuus
-Kaikille pakollinen aloitustilaisuus keskiviikkona 1.11. klo 14.15 - 15.00 luokassa D123. 
+Kaikille pakollinen aloitustilaisuus keskiviikkona 17.1. klo 16 - 17 luokassa B119. 
 
 Jos et pääse paikalle, ota yhteyttä ohjaajaan. 
 
@@ -12,11 +12,11 @@ Jos et pääse paikalle, ota yhteyttä ohjaajaan.
 Kurssin IRC-kanava on **#tiralabra2017** @IRCnet.
 Kurssin [telegram-kanava](https://t.me/tkttiralabra).
 
-Käytän itse melkein pelkästään telegrammia, joten minut saa sieltä varmemmin kiinni.
+Ohjaajaa ei telegrammista löydy mutta siellä saanee hengata jos haluaa. Ircistä tavoittaa aika hyvin etenkin highlightaamalla.
 
 ## Ohjaus
-* Keskiviikkoisin klo 14-16 luokassa B221 **HUOM** 22.11 oleva paja on siirretty torstaihin 23.11 klo 16-18 luokkaan BK107
-* Ota yhteyttä sähköpostilla tai telegrammissa jos haluaisit tavata johonkin muuhun aikaan
+* Perjantaisin klo 15-19 luokassa B221
+* Ota yhteyttä sähköpostilla tai ircissä jos haluaisit tavata johonkin muuhun aikaan
 * Ohjausaikoihin voi tulla muutoksia
 
 ## Demotilaisuus
